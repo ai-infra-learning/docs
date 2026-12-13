@@ -26,3 +26,9 @@ title: "Agent"
 | [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) | Kubernetes SIG Apps 的 Sandbox CRD 与控制器，为有状态单实例环境提供稳定身份、持久化、生命周期管理和预热池，并将底层隔离交给 gVisor、Kata 等 Runtime。 | [官方文档](https://agent-sandbox.sigs.k8s.io/docs/) |
 | [openkruise/agents](https://github.com/openkruise/agents) | 面向 Kubernetes Agent Sandbox 生命周期管理的 Operator，提供资源池、动态扩缩、休眠与 Checkpoint、会话路由，以及 E2B 和 Kubernetes API。 | [官方文档](https://openkruise.io/kruiseagents/introduction) |
 | [volcano-sh/agentcube](https://github.com/volcano-sh/agentcube) | Volcano 社区面向 Agent 工作负载提出的管理系统，聚焦低延迟调度、有状态休眠恢复、高密度资源利用和命令式执行 API。 | [项目提案](https://github.com/volcano-sh/volcano/issues/4686) |
+
+## Agent 工作区
+
+| 项目 | 简介 | 参考资料 |
+|------|------|----------|
+| [LayerFS](https://github.com/Ephemeral-AI-Lab/layerfs) | 面向 Coding Agent 的版本化文件系统。多个可写工作区共享包含源码、依赖和构建产物的基线快照，各自在独立分支保存改动；可通过 PostgreSQL Store 跨机器接续已提交的工作。 | [快速开始](https://layerfs.ai/docs/quickstart/) · [与 Git Worktree 的对比](https://layerfs.ai/docs/compare/#worktrees) |
