@@ -102,7 +102,7 @@
               "resources/gpu-infrastructure",
               "resources/performance-analysis",
               "resources/agents",
-              "resources/voice"
+              "resources/multimodal"
             ]
           }
         ]
