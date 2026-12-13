@@ -101,7 +101,8 @@
               "resources/gpu-programming",
               "resources/gpu-infrastructure",
               "resources/performance-analysis",
-              "resources/agents"
+              "resources/agents",
+              "resources/multimodal"
             ]
           }
         ]
