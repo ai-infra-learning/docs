@@ -26,9 +26,14 @@ title: "Agent"
 | [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) | Kubernetes SIG Apps 的 Sandbox CRD 与控制器，为有状态单实例环境提供稳定身份、持久化、生命周期管理和预热池，并将底层隔离交给 gVisor、Kata 等 Runtime。 | [官方文档](https://agent-sandbox.sigs.k8s.io/docs/) |
 | [openkruise/agents](https://github.com/openkruise/agents) | 面向 Kubernetes Agent Sandbox 生命周期管理的 Operator，提供资源池、动态扩缩、休眠与 Checkpoint、会话路由，以及 E2B 和 Kubernetes API。 | [官方文档](https://openkruise.io/kruiseagents/introduction) |
 | [volcano-sh/agentcube](https://github.com/volcano-sh/agentcube) | Volcano 社区面向 Agent 工作负载提出的管理系统，聚焦低延迟调度、有状态休眠恢复、高密度资源利用和命令式执行 API。 | [项目提案](https://github.com/volcano-sh/volcano/issues/4686) |
+| [cloudflare/containers](https://github.com/cloudflare/containers) | Cloudflare Containers 的 TypeScript SDK，从 Workers 管理容器启停、请求代理和生命周期事件；容器调度与实例运行由 Cloudflare 托管平台负责。 | [Containers 文档](https://developers.cloudflare.com/containers/) · [平台架构](https://blog.cloudflare.com/faster-agent-sandboxes/) |
+| [cloudflare/sandbox-sdk](https://github.com/cloudflare/sandbox-sdk) | 面向已启动的 Cloudflare 容器提供文件操作、存储桶挂载和目录备份。仓库包含 `@cloudflare/sandbox` SDK 和容器内的 `sandbox-shim`。 | [Sandbox SDK 文档](https://developers.cloudflare.com/sandbox/reference/) |
+| [cloudflare/workerd](https://github.com/cloudflare/workerd) | Cloudflare Workers 背后的开源 JavaScript / WebAssembly 运行时，包含 Dynamic Workers 的动态加载能力。Cloudflare 托管平台另有多租户隔离与防护。 | [Dynamic Workers 文档](https://developers.cloudflare.com/dynamic-workers/) · [Workers 安全模型](https://developers.cloudflare.com/workers/reference/security-model/) |
+| [vercel-labs/just-bash](https://github.com/vercel-labs/just-bash) | 在虚拟文件系统上模拟 Bash 和常用命令。Cloudflare Computer 用它在 Dynamic Worker 中执行轻量 Shell 操作，无需启动 Linux 容器。 | [Cloudflare Worker Shell 示例](https://github.com/cloudflare/computer/blob/main/examples/worker-shell/README.md) |
 
 ## Agent 工作区
 
 | 项目 | 简介 | 参考资料 |
 |------|------|----------|
 | [LayerFS](https://github.com/Ephemeral-AI-Lab/layerfs) | 面向 Coding Agent 的版本化文件系统。多个可写工作区共享包含源码、依赖和构建产物的基线快照，各自在独立分支保存改动；可通过 PostgreSQL Store 跨机器接续已提交的工作。 | [快速开始](https://layerfs.ai/docs/quickstart/) · [与 Git Worktree 的对比](https://layerfs.ai/docs/compare/#worktrees) |
+| [cloudflare/computer](https://github.com/cloudflare/computer) | 在 Durable Object 的 SQLite 中持久化 Agent 工作区。Dynamic Worker 通过 RPC 访问文件，Linux 容器通过 FUSE 挂载同一份工作区。 | [发布文章](https://blog.cloudflare.com/cloudflare-computer/) · [SDK 文档](https://github.com/cloudflare/computer/blob/main/packages/computer/README.md) |
