@@ -43,6 +43,7 @@ Harness Engineering 指的是一种开发方式：工程师设计环境、规则
 | 资源 | 类型 | 简介 | 资料 |
 |------|------|------|------|
 | [您的智能体需要计算机，而不是容器——隆重推出 @cloudflare/computer](https://blog.cloudflare.com/zh-cn/cloudflare-computer/) | 博客 | 介绍 `@cloudflare/computer` 如何在 Worker Isolate 和容器沙箱之间共享持久化文件系统：文件操作和数据处理可在 Isolate 中完成，需要 Linux 或原生二进制的命令则按需交给容器。 | [英文原文](https://blog.cloudflare.com/cloudflare-computer/) · [代码](https://github.com/cloudflare/computer) |
+| [FS 是 State，OS 是 Compute：下一代存算分离 Agent Sandbox Infra 的架构思考](https://mp.weixin.qq.com/s/QnVr5noUrirNcCm1uBWVCQ) | 技术文章 | 讨论 Agent Sandbox 如何将持久化工作区和计算环境分开：通过文件 API 直接读写工作区，执行程序时再按需挂载到 Linux microVM。文章也比较了文件级与块级存储的取舍。 | |
 
 ## 自主研究
 
